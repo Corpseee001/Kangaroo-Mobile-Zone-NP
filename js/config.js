@@ -3,8 +3,8 @@
 // PART 1: shop details. Name, phone, WhatsApp, address, hours and links.
 const SHOP = {
   name: "Kangaroo Mobile Zone",
-  phone: "9800000000",
-  whatsapp: "9779800000000",
+  phone: "977-9824980808",
+  whatsapp: "977-9824980808",
   facebook: "https://www.facebook.com/share/1KhMF7ZM5c/",
   instagram: "https://www.instagram.com/kangaroomobilzonebirtamode?lqvp=ZmRnam55bXQwMjl0",
   address: {en: "Birtamode, Jhapa", ne: "बिर्तामोड, झापा"},

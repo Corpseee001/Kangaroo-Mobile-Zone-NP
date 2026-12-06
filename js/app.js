@@ -38,7 +38,7 @@ function applyLang(){
   $("lang").textContent = lang === "en" ? "नेपाली" : "English";
   $("place").textContent = SHOP.place[lang]; $("addr").textContent = SHOP.address[lang]; $("hours").textContent = SHOP.hours[lang];
   $("cs").innerHTML = CATS.map(c => `<option value="${c}">${esc(t("c_" + c))}</option>`).join(""); $("cs").value = cat;
-  $("svc").innerHTML = SERVICES.map(k => `<div><span>${esc(t("s_" + k))}</span><a class="btn" target="_blank" rel="noopener" href="${waLink("Hello " + SHOP.name + ", my phone has this problem: " + T.en["s_" + k] + ". Please tell me the repair price.")}">${esc(t("askPrice"))}</a></div>`).join("");
+    $("repairCall").href = "tel:+977" + SHOP.phone;
   showSlide(); render(); renderPay();
 }
 function render(){
