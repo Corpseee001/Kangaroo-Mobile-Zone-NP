@@ -31,8 +31,8 @@ function toast(m){
   tt = setTimeout(() => { try { el.hidePopover(); } catch (e) {} el.classList.remove("on"); }, 2200);
 }
 function paint(){
-  $("wishBtn").textContent = "\u2665 " + x("wish") + " (" + wish.length + ")";
-  $("cmpBtn").textContent = x("cmp") + " (" + cmp.length + ")";
+  $("wishBtn").innerHTML = "\u2665 <span class=\"lb\">" + x("wish") + "</span> (" + wish.length + ")";
+  $("cmpBtn").innerHTML = "\u21C4 <span class=\"lb\">" + x("cmp") + "</span> (" + cmp.length + ")";
   $("aiBtn").textContent = x("ask");
   document.querySelectorAll(".heart").forEach(b => { const on = wish.includes(b.dataset.n); b.setAttribute("aria-pressed", on); b.setAttribute("aria-label", on ? x("remw") : x("addw")); });
   document.querySelectorAll(".cmpb").forEach(b => { b.setAttribute("aria-pressed", cmp.includes(b.dataset.n)); b.setAttribute("aria-label", x("cmp")); });

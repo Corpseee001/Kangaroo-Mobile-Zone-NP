@@ -1,0 +1,61 @@
+/* MOBILE AND LOGO: loads last. Phone layout is the block under @media (max-width:760px). */
+.logo img{height:84px;width:auto;display:block}
+.aifab{left:auto;right:16px;bottom:76px}
+.sec,.facts{padding-left:20px;padding-right:20px}
+@media (max-width:760px){
+  body{font-size:15px}
+  .wrap{padding-left:16px;padding-right:16px}
+  .sec,.facts{padding-left:16px;padding-right:16px}
+  /* top bar */
+  #welcome{display:none}
+  .top .wrap{min-height:38px}
+  .top nav{width:100%;justify-content:space-between;gap:8px}
+  .top a,.tb,#lang{font-size:.8rem}
+  .tb,#lang{padding:3px 9px;white-space:nowrap}
+  .lb{display:none}
+  /* header */
+  .head .wrap{gap:10px;padding-top:10px;padding-bottom:12px}
+  .logo{width:100%}
+  .logo img{height:76px}
+  .search{min-width:0;flex:1 1 100%}
+  .search select{max-width:112px;padding:0 4px;font-size:.78rem}
+  .search input{padding:0 10px;font-size:.95rem}
+  .search .go{padding:0 16px;font-size:.9rem}
+  /* menu */
+  .menu a{min-height:46px;padding:0 15px;font-size:.92rem}
+  .menu a.all{padding:0 18px}
+  /* hero */
+  .hero .wrap{min-height:0;padding-top:34px;padding-bottom:70px}
+  .hero h1{font-size:2rem;margin-bottom:10px}
+  .hero p{font-size:1.02rem;margin-bottom:20px}
+  .hero .btn{width:100%;max-width:320px}
+  /* sections */
+  h2{font-size:1.4rem}
+  .sec{padding-top:28px}
+  .band{padding:28px 0;margin-top:12px}
+  .facts{gap:20px;padding-top:28px;padding-bottom:28px}
+  .mapbox iframe{height:260px}
+  /* product cards: two columns */
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .body{padding:10px}
+  .card h3{font-size:.92rem}
+  .specs{font-size:.78rem}
+  .kind{font-size:.74rem}
+  .price{font-size:1.05rem;margin:6px 0}
+  .card .btn{min-height:38px;padding:0 8px;font-size:.85rem}
+  .acts{flex-direction:column;gap:6px}
+  .acts .btn{width:100%;flex:none}
+  .nv{width:30px;height:30px;font-size:1.2rem}
+  .pk{width:32px;height:32px;top:6px;font-size:1rem}
+  .heart{right:6px}
+  .cmpb{left:6px}
+  .miss{font-size:.7rem;padding:6px}
+  /* floating buttons */
+  .cartfab,.aifab{padding:9px 14px;font-size:.82rem}
+  .cartfab{bottom:80px}
+  .aifab{bottom:126px}
+  /* windows open from the bottom like a sheet */
+  dialog{margin:auto 0 0 0;max-width:100%;width:100%;max-height:88vh;border-radius:14px 14px 0 0;padding:16px}
+  .pdg{gap:12px}
+  .toast{bottom:150px}
+}
