@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kangaroo Mobile Zone | Phones, repairs and accessories in Kathmandu</title>
-<meta name="description" content="New and refurbished phones, accessories and phone repair in Kathmandu. Order on WhatsApp or call the shop.">
+<title>Kangaroo Mobile Zone | Phones, repairs and accessories in Birtamode</title>
+<meta name="description" content="New and refurbished phones, accessories and phone repair in Birtamode, Jhapa. Order on WhatsApp or call the shop.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -30,8 +30,16 @@
 </div></header>
 
 <!-- RED MENU BAR -->
-<div class="menu"><div class="wrap" id="menu">
-  <a class="all" href="#products" data-c="all" data-i18n="allCats"></a>
+<div class="menu"><nav class="wrap" id="menu" aria-label="Main navigation">
+  <details class="category-nav">
+    <summary><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="allCats"></span></summary>
+    <div class="category-popover">
+      <a href="#products" data-c="all" data-i18n="c_all"></a>
+      <a href="#products" data-c="new" data-i18n="c_new"></a>
+      <a href="#products" data-c="refurb" data-i18n="c_refurb"></a>
+      <a href="#products" data-c="acc" data-i18n="c_acc"></a>
+    </div>
+  </details>
   <a href="#top" aria-current="true" data-i18n="n_home"></a>
   <a href="#products" data-c="new" data-i18n="c_new"></a>
   <a href="#products" data-c="refurb" data-i18n="c_refurb"></a>
@@ -39,15 +47,53 @@
   <a href="#repair" data-i18n="n_rep"></a>
   <a href="#pay" data-i18n="n_pay"></a>
   <a href="#visit" data-i18n="n_visit"></a>
-</div></div>
+</nav></div>
 
 <main id="top">
 <!-- HERO BANNER -->
-<section class="hero"><div class="wrap">
-  <div><h1 id="hh"></h1><p id="hp"></p><a class="btn" id="hb" href="#products"></a></div>
-  <div class="art" aria-hidden="true"><div class="ph"></div><div class="glow"></div></div>
+<section class="hero"><div class="wrap hero-layout">
+  <div class="hero-copy">
+    <span class="hero-tag" data-i18n="heroTag"></span>
+    <h1 id="hh"></h1><p id="hp"></p>
+    <div class="hero-actions">
+      <a class="btn" id="hb" href="#products"></a>
+      <a class="btn hero-visit" href="#visit" data-i18n="heroVisit"></a>
+    </div>
+    <div class="hero-trust">
+      <span><i aria-hidden="true">01</i><b data-i18n="heroTrust1"></b></span>
+      <span><i aria-hidden="true">02</i><b data-i18n="heroTrust2"></b></span>
+    </div>
+  </div>
+  <div class="art">
+    <div class="hero-frame"><img id="heroImage" src="photos/iphone11.jpeg" alt="" fetchpriority="high"></div>
+  </div>
   <div class="dots" id="dots"></div>
 </div></section>
+
+<!-- QUICK CATEGORY LINKS -->
+<section class="wrap quick-cats" id="quickCats" aria-labelledby="browseHeading">
+  <h2 id="browseHeading" data-i18n="browseHeading"></h2>
+  <div class="quick-grid">
+    <a class="quick-card" href="#products" data-c="new">
+      <span class="quick-index">01</span>
+      <strong data-i18n="c_new"></strong>
+      <span data-i18n="tileNew"></span>
+      <span class="quick-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="quick-card" href="#products" data-c="refurb">
+      <span class="quick-index">02</span>
+      <strong data-i18n="c_refurb"></strong>
+      <span data-i18n="tileRefurb"></span>
+      <span class="quick-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="quick-card" href="#products" data-c="acc">
+      <span class="quick-index">03</span>
+      <strong data-i18n="c_acc"></strong>
+      <span data-i18n="tileAcc"></span>
+      <span class="quick-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
 
 <!-- PRODUCTS -->
 <section class="wrap sec" id="products">

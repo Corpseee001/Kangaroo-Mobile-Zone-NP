@@ -23,10 +23,14 @@
   .search input{padding:0 10px;font-size:.95rem}
   .search .go{padding:0 16px;font-size:.9rem}
   /* menu */
-  .menu a{min-height:46px;padding:0 15px;font-size:.92rem}
-  .menu a.all{padding:0 18px}
+  .menu .wrap{flex-wrap:wrap}
+  .category-nav{flex-basis:100%}
+  .category-nav summary{min-height:44px;padding:0 16px}
+  .category-popover{position:static;width:auto;box-shadow:none;padding:0}
+  .category-popover a{min-height:40px;padding-left:34px}
+  .menu a{min-height:42px;padding:0 12px;font-size:.84rem}
   /* hero */
-  .hero .wrap{min-height:0;padding-top:34px;padding-bottom:70px}
+  .hero .wrap{min-height:0;padding-top:30px;padding-bottom:58px}
   .hero h1{font-size:2rem;margin-bottom:10px}
   .hero p{font-size:1.02rem;margin-bottom:20px}
   .hero .btn{width:100%;max-width:320px}

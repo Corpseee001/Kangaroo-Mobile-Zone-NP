@@ -3,7 +3,11 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const rs = n => "Rs " + Number(n).toLocaleString("en-IN");
 const waLink = x => "https://wa.me/" + SHOP.whatsapp + "?text=" + encodeURIComponent(x);
-const CATS = ["all","new","refurb","acc"], SLIDES = [{b:"refurb"},{b:"#repair"},{b:"acc"}];
+const CATS = ["all","new","refurb","acc"], SLIDES = [
+  {b:"refurb", image:"photos/iphone11.jpeg"},
+  {b:"#repair", image:"photos/84c2d157-f3d4-4d7f-9e42-230879a308a0.jpg"},
+  {b:"acc", image:"photos/Youngkit_Cyberpunk_360.jpg"}
+];
 let lang = "en", cat = "all", slide = 0;
 const t = k => T[lang][k];
 
@@ -19,7 +23,14 @@ function setCat(c){ cat = c; $("cs").value = c; render(); }
 $("sf").addEventListener("submit", e => { e.preventDefault(); render(); $("products").scrollIntoView(); });
 $("q").addEventListener("input", render);
 $("cs").addEventListener("change", e => setCat(e.target.value));
-$("menu").addEventListener("click", e => { const a = e.target.closest("a[data-c]"); if (a) setCat(a.dataset.c); });
+$("menu").addEventListener("click", e => {
+  const a = e.target.closest("a[data-c]");
+  if (a){ setCat(a.dataset.c); const panel = a.closest("details"); if (panel) panel.open = false; }
+});
+$("quickCats").addEventListener("click", e => {
+  const a = e.target.closest("a[data-c]");
+  if (a) setCat(a.dataset.c);
+});
 $("lang").addEventListener("click", () => { lang = lang === "en" ? "ne" : "en"; applyLang(); });
 $("dots").addEventListener("click", e => { const b = e.target.closest("button"); if (b){ slide = +b.dataset.i; showSlide(); } });
 $("hb").addEventListener("click", () => { const b = SLIDES[slide].b; if (b[0] !== "#") setCat(b); });
@@ -27,6 +38,7 @@ $("hb").addEventListener("click", () => { const b = SLIDES[slide].b; if (b[0] !=
 function showSlide(){
   const n = slide + 1, b = SLIDES[slide].b;
   $("hh").textContent = t("s" + n + "h"); $("hp").textContent = t("s" + n + "p"); $("hb").textContent = t("s" + n + "b");
+  $("heroImage").src = SLIDES[slide].image;
   $("hb").href = b[0] === "#" ? b : "#products";
   $("dots").innerHTML = SLIDES.map((s, i) => `<button type="button" data-i="${i}" aria-label="Slide ${i + 1}" ${i === slide ? 'aria-current="true"' : ""}></button>`).join("");
 }

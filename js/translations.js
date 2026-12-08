@@ -1,6 +1,8 @@
 /* TRANSLATIONS: all visible text in English (en) and Nepali (ne). Keep both sides in step. */
 const T = {
  en:{welcome:"Welcome to ",go:"Search",callUs:"Call us:",callNow:"Call now",waBar:"WhatsApp us",allCats:"All Categories",n_home:"Home",n_rep:"Repairs",n_visit:"Visit us",
+  heroTag:"Your Birtamode mobile store",heroVisit:"Visit our shop",heroTrust1:"Honest advice",heroTrust2:"Repairs you can trust",
+  browseHeading:"Find your next favourite",tileNew:"Explore phones for every day",tileRefurb:"Quality-checked, value-smart picks",tileAcc:"Cases, chargers and more",
   c_all:"All categories",c_new:"New phones",c_refurb:"Refurbished phones",c_acc:"Accessories",search:"Search here...",
   s1h:"Refurbished phones",s1p:"Checked phones with battery health and warranty. Pay cash when you receive it.",s1b:"Shop refurbished",
   s2h:"Fast phone repair",s2p:"Cracked screen or weak battery? Send a photo on WhatsApp and get the price first.",s2b:"Ask repair price",
@@ -17,6 +19,8 @@ const T = {
   pay3:"Send the payment screenshot and transaction ID on WhatsApp. We prepare your order after we confirm the payment.",
   payBtn:"Send payment proof on WhatsApp",payMsg:"I have paid for my order. Amount: Rs ___. Transaction ID: ___. Items: ___."},
  ne:{welcome:"स्वागत छ, ",go:"खोज्नुहोस्",callUs:"फोन गर्नुहोस्:",callNow:"अहिले फोन गर्नुहोस्",waBar:"WhatsApp गर्नुहोस्",allCats:"सबै श्रेणी",n_home:"गृहपृष्ठ",n_rep:"मर्मत",n_visit:"पसलमा आउनुहोस्",
+  heroTag:"बिर्तामोडको मोबाइल पसल",heroVisit:"पसलमा आउनुहोस्",heroTrust1:"इमानदार सुझाव",heroTrust2:"भरपर्दो मर्मत",
+  browseHeading:"आफूलाई चाहिएको सामान छान्नुहोस्",tileNew:"हरेक दिनका लागि फोन हेर्नुहोस्",tileRefurb:"जाँचिएका र किफायती फोन",tileAcc:"कभर, चार्जर र थप",
   c_all:"सबै श्रेणी",c_new:"नयाँ फोन",c_refurb:"रिफर्बिस्ड फोन",c_acc:"एक्सेसरिज",search:"यहाँ खोज्नुहोस्...",
   s1h:"रिफर्बिस्ड फोन",s1p:"ब्याट्री अवस्था र वारेन्टीसहित जाँचिएका फोन। सामान हातमा आएपछि नगद तिर्नुहोस्।",s1b:"रिफर्बिस्ड हेर्नुहोस्",
   s2h:"छिटो फोन मर्मत",s2p:"स्क्रिन फुट्यो वा ब्याट्री कमजोर छ? WhatsApp मा फोटो पठाउनुहोस्, पहिले नै मूल्य थाहा पाउनुहोस्।",s2b:"मर्मतको मूल्य सोध्नुहोस्",
