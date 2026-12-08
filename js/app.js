@@ -38,7 +38,7 @@ function applyLang(){
   $("lang").textContent = lang === "en" ? "नेपाली" : "English";
   $("place").textContent = SHOP.place[lang]; $("addr").textContent = SHOP.address[lang]; $("hours").textContent = SHOP.hours[lang];
   $("cs").innerHTML = CATS.map(c => `<option value="${c}">${esc(t("c_" + c))}</option>`).join(""); $("cs").value = cat;
-    $("repairCall").href = "tel:+977" + SHOP.phone;
+  $("repairCall").href = "tel:+977" + SHOP.phone;
   showSlide(); render(); renderPay();
 }
 function render(){
@@ -78,3 +78,17 @@ function renderPay(){
   $("payWa").href = waLink("Hello " + SHOP.name + ", " + t("payMsg"));
 }
 applyLang();
+
+/* AUTO ROTATE THE HERO SLIDES: change 2000 (milliseconds) to make it faster or slower */
+let slideTimer;
+function startSlides(){
+  clearInterval(slideTimer);
+  slideTimer = setInterval(() => { slide = (slide + 1) % SLIDES.length; showSlide(); }, 2000);
+}
+const heroBox = document.querySelector(".hero");
+heroBox.addEventListener("mouseenter", () => clearInterval(slideTimer));
+heroBox.addEventListener("mouseleave", startSlides);
+heroBox.addEventListener("focusin", () => clearInterval(slideTimer));
+heroBox.addEventListener("focusout", startSlides);
+$("dots").addEventListener("click", startSlides);
+startSlides();
