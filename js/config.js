@@ -30,7 +30,7 @@ const PRODUCTS = [
 const SERVICES = ["screen","battery","port","water","software","speaker"];
 // PART 4: payment QR codes. Leave qr:"" and number:"" empty to hide an entry.
 const PAYMENT = {
-  fonepay: {label:"Fonepay QR", qr:"photos/payment/fonepay_qr.png", name:"Kangaroo Mobile Zone"},
+  fonepay: {label:"Fonepay QR", qr:"photos/Payment/fonepay_qr.png", name:"Kangaroo Mobile Zone"},
   esewa: {label:"eSewa", qr:"", number:"", name:""}
 };
 /* ===== END OF EDIT BLOCK ===== */
